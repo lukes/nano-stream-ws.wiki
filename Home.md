@@ -1,1 +1,1 @@
-* [Authenticating using JWT (JSON Web Token)](sdfsdfsdf)
+* [Authenticating using JWT (JSON Web Token)](Authenticating-with-JWT)
