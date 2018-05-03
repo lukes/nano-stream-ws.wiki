@@ -1,4 +1,4 @@
-## Generating JSON Web Tokens (JWT)
+## Generating JWT
 
 Have a read about [JWT](https://jwt.io/introduction/) to understand header, payload and signatures. There are [JWT libraries](https://jwt.io/) for all common languages that help you generate them.
 
