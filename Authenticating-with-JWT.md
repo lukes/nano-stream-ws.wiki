@@ -22,7 +22,7 @@ There are plenty of [JWT libraries](https://jwt.io/) for most languages. We'll l
 const jwt = require('jsonwebtoken');
 
 // jsonwebtoken defaults to using "HS256" for the algorithm,
-// so we didn't need to declare it anywhere.
+// so we don't need to declare it anywhere.
 //
 // This token can only be used to establish a connection for 10 seconds
 // after it was issued
