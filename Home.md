@@ -1,1 +1,1 @@
-* [Authenticating using JWT (JSON Web Token)](Authenticating-with-JWT)
+* [Authenticating using JWT (JSON Web Token)](Authenticating-with-JSON-Web-Tokens-(JWT))
