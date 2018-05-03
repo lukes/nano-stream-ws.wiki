@@ -12,7 +12,7 @@ Have a read about [JWT](https://jwt.io/introduction/) to understand header, payl
 
 ### An important note on the expiration time
 
-Because the client only ever listens passively to the websocket stream from `nano-stream-ws` and never sends messages back, the value for the expiration time should be the unix time when the bearer of the token **can no longer establish a connection**. I recommend you set the expiration time to about 10 seconds into the future.
+Because the client only ever listens passively to the websocket stream from `nano-stream-ws` and never sends messages back, the value for the expiration time should be the unix time when the bearer of the token **can no longer initialize a new connection**. I recommend you set the expiration time to about 10 seconds into the future.
 
 ### Example
 
