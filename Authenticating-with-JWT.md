@@ -43,13 +43,13 @@ Your server should output the token into the HTML page that you give to your use
 For example, in Rails:
 
 ```erb
-<script>var jwtToken = "<%= @jwt_token %>"</script>
+<script>var jwtToken = "<%= @jwt_token %>";</script>
 ```
 
 Or PHP:
 
 ```php
-<script>var jwtToken = "<? echo $jwt_token ?>"</script>
+<script>var jwtToken = "<? echo $jwt_token ?>";</script>
 ```
 
  should be passed to the websocket server during the connection to it in an `Authorization` header using the `Bearer` scheme.
