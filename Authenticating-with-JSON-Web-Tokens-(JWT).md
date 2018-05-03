@@ -4,7 +4,7 @@ Have a read about [JWT](https://jwt.io/introduction/) to understand header, payl
 
 ### Expectations
 
-`nano-stream-ws` has some expectations of the JWT in order to secure your connection. Whichever library you use, you must be able to do the following:
+`nano-stream-ws` has some expectations of the JWT you generate. Whichever library you use, you must be able to do the following:
 
 * Algorithm must be HMAC SHA256 (`"HS256"`)
 * There must be an expiration time set
