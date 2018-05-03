@@ -1,6 +1,6 @@
 ## Generating the token
 
-Have a read about [JWT](https://jwt.io/introduction/) to understand header, payload and signatures. There are plenty of [JWT libraries](https://jwt.io/) for most languages, and they tend to abstract the spec to make it more usable. 
+Have a read about [JWT](https://jwt.io/introduction/) to understand header, payload and signatures. There are [JWT libraries](https://jwt.io/) for all common languages, and they tend to abstract the spec to make it more usable. 
 
 ### Expectations
 
@@ -12,11 +12,11 @@ Have a read about [JWT](https://jwt.io/introduction/) to understand header, payl
 
 ### An important note on the expiration time
 
-Because the client only ever listens passively to the websocket stream from `nano-stream-ws` and never sends messages back, the value for the expiration time should be the unix time when the bearer of the token **can no longer initialize a new connection**. I recommend you set the expiration time to about 10 seconds into the future.
+Because the client only ever listens passively to the websocket stream from `nano-stream-ws` and never sends messages back, the value for the expiration time should be the unix time when the bearer of the token can no longer initialize a new connection. I recommend you set the expiration time to about 10 seconds into the future.
 
 ### Example
 
-There are plenty of [JWT libraries](https://jwt.io/) for most languages. We'll look at generating a valid JWT using the npm package [`jsonwebtoken`](https://github.com/auth0/node-jsonwebtoken) running on a server:
+There are [JWT libraries](https://jwt.io/) for all common languages. We'll look at generating a valid JWT using the npm package [`jsonwebtoken`](https://github.com/auth0/node-jsonwebtoken) running on a server:
 
 ```javascript
 const jwt = require('jsonwebtoken');
