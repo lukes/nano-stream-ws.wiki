@@ -59,3 +59,13 @@ exampleSocket.onmessage = function (event) {
   console.log(event.data);
 }
 ```
+
+### Troubleshooting
+
+Any errors should be logged from your `nano-stream-ws` process. These are all the reasons for why a JWT connection might be rejected:
+
+* No token supplied (the `t` param in the URI)
+* Token was invalid (malformed - check the token your server is outputting against the [jwt.io debugger](https://jwt.io/))
+* Token has no expiration
+* Token has expired
+* Token has already been used by another client 
