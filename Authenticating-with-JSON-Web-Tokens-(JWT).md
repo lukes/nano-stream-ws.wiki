@@ -9,6 +9,7 @@ Have a read about [JWT](https://jwt.io/introduction/) to understand header, payl
 * Algorithm must be HMAC SHA256 (`"HS256"`)
 * There must be an expiration time set
 * It must be signed with the same secret you pass to the `nano-stream-ws` executable
+* It can't be used more than once. If a client attempts to connect with the same token again it will be rejected, so a new token must be generated for each connection and user
 
 ### An important note on the expiration time
 
@@ -46,8 +47,15 @@ For example, in PHP:
 <script>var jwtToken = "<? echo $jwt_token ?>";</script>
 ```
 
- should be passed to the websocket server during the connection to it in an `Authorization` header using the `Bearer` scheme.
+### Passing the token to the websocket server
 
-Example header:
+Because the Websocket protocol doesn't allow setting headers, the token is passed to the server as part of the query string. The param name is `t`:
 
-    Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MjUzMzM4NzV9.9nz26ev26yhbBgZ3iY8LDp_uylQ2NpErvREWVMU2HZc
+```javascript
+var exampleSocket = new WebSocket("ws://www.example.com/?t="+jwtToken);
+
+// Log the stream to the console:
+exampleSocket.onmessage = function (event) {
+  console.log(event.data);
+}
+```
