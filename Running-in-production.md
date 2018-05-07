@@ -1,6 +1,6 @@
 ### Create a user to run the processes
  
-  adduser nanostream
+    adduser nanostream
 
 ### Daemonizing the processes
 
