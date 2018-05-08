@@ -20,3 +20,7 @@ Then tell pm2 to manage the two executables:
 Any arguments can be passed like this:
 
     pm2 start nano-stream-ws -- port=8081
+
+Check that the executables are running correctly by tailing their logs:
+
+    pm2 logs
